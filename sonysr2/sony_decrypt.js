@@ -1,5 +1,5 @@
 /*
-	Sony SR2Private decryption — a port of LibRaw's `LibRaw::sony_decrypt`
+	Sony SR2Private decryption -- a port of LibRaw's `LibRaw::sony_decrypt`
 	(`src/metadata/sony.cpp`, LibRaw 0.21.4):
 	  Copyright 2019-2021 LibRaw LLC (info@libraw.org)
 	  LibRaw uses code from dcraw.c -- Dave Coffin's raw photo decoder,
@@ -12,7 +12,7 @@
 	The cipher is carried over verbatim: a 127-word pad seeded from the key by k = k * 48828125 + 1,
 	extended by the shift-XOR recurrence, then each 32-bit word of the data XORed with the next pad
 	word. Changed from upstream: upstream keeps the pad byte-swapped (htonl) and XORs words in host
-	order; here the pad stays in its natural order and each word is XORed big-endian, byte by byte —
+	order; here the pad stays in its natural order and each word is XORed big-endian, byte by byte --
 	the same bytes, without depending on the host's endianness. The pad lives in a local instead of
 	LibRaw's thread-local state, and the call always starts a fresh stream (upstream's `start` = 1,
 	the only way this metadata path calls it).

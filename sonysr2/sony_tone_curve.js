@@ -1,5 +1,5 @@
 /*
-	Sony ARW tone curve (raw IFD tag 0x7010) — a port of the curve LibRaw builds from it
+	Sony ARW tone curve (raw IFD tag 0x7010) -- a port of the curve LibRaw builds from it
 	(`src/metadata/tiff.cpp`, case 0x7010, and `src/metadata/identify.cpp`, the identity start;
 	LibRaw 0.21.4), as used by `LibRaw::sony_arw2_load_raw`:
 	  Copyright 2019-2021 LibRaw LLC (info@libraw.org)
